@@ -1,0 +1,17 @@
+BART Predict-then-Optimize | Step 1 Automated Verification Report
+Generated: 2026-12-25T22:58:42
+============================================================================
+[PASS] Processed artifacts existence: 13/13 present
+[PASS] Station code match (O-D vs GTFS 50 parents): GTFS_parents=50, OD_unique=50, unmatched=0
+[PASS] O-D passenger conservation (raw == inter + self; parquet == inter - rollover): raw=215,134,384, inter=211,818,460, self=3,315,924, rollover_inter=1,307, parquet_inter=211,817,153, diff=0
+[PASS] Kirchhoff node flow balance (MNL full 50-station): max_abs_err=7.276e-12, mean_abs_err=2.644e-14
+[PASS] Edge-flow path-length conservation: expected=1,555,891,484.0, actual=1,555,891,484.0, rel_err=1.532e-16
+[PASS] Continuous hourly timeline (no gaps/duplicates): hours=34320 (expected 34320), monotonic=True, all_1h_step=True
+[PASS] Closed/zero-ridership hours carry zero edge flow: zero_hours=1409, max_edge_flow_on_zero_hours=0.0
+[PASS] Zero NaN/Inf across NPZ tensors & exogenous features: Y=(34320, 95), X_dyn=(34320, 13), X_stat=(95, 5)
+[PASS] Non-negativity & random-walk row normalization: Y_min=0.0000, P_fwd_err=5.96e-08, P_bwd_err=1.19e-07
+[PASS] Chronological split & train-only scaler (no leakage): train=17544, val=4344, test=12432, mean_err=5.89e-05, std_err=5.72e-05
+[PASS] Yellow Line heavy-rail GTFS baseline integrity: heavy_edges=95, full_edges=101, y_stations=25, one_way=86.5m, weekday_deps={'Yellow-N': 103, 'Yellow-S': 103}
+[PASS] Evidence tables & 5 high-DPI PNG charts: 14/14 non-empty
+============================================================================
+OVERALL RESULT: ALL CHECKS PASSED

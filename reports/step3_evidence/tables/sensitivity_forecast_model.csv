@@ -1,0 +1,5 @@
+model_policy,n_weekdays,mean_wait_pax_min,mean_wait_min,total_overload_pax,mean_overload_pax,overload_days,mean_carkm,mean_trips
+GWN_Robust_P50_P90,60,220962.9,4.158,1434.9,23.92,6,126364.3,270.42
+LightGBM_Robust_P50_P90,60,221540.0,4.167,337.8,5.63,2,126511.1,269.0
+GWN_Det_P50_P50,60,220242.8,4.147,5641.7,94.03,15,126364.3,272.28
+Oracle_True,60,220713.3,4.152,98.6,1.64,2,125607.4,268.78

@@ -1,0 +1,7 @@
+trip_dropped,scenario,n_runs,avg_wait_min,p95_wait_min,left_behind_rate_pct,left_behind_pax_mean,max_load_factor_pct,full_trains_mean,capacity_violations
+0,Deterministic_MILP,200,4.3991,8.8618,0.7005,652.425,99.8804,8.21,0
+0,GTFS_Baseline,200,6.4859,13.2068,1.6688,1556.445,99.9734,11.895,0
+0,Robust_MILP,200,4.4331,8.8604,0.1878,177.235,97.011,2.305,0
+1,Deterministic_MILP,200,4.4814,9.0739,1.021,950.73,100.0,9.855,0
+1,GTFS_Baseline,200,6.9509,15.0268,2.7869,2598.385,100.0,15.535,0
+1,Robust_MILP,200,4.5017,9.0515,0.3878,363.445,100.0,3.37,0

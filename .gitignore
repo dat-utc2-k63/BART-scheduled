@@ -1,0 +1,21 @@
+# Raw & processed data (reproducible via src/run_step1.py)
+data/raw/
+data/processed/
+data/predictions/
+data/step2_outputs/
+data/timetables/
+kaggle_bundle/
+tests/_smoke_out/
+
+# Python cache & artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,13 @@
+period,scenario,mean_trips_per_day,mean_carkm_per_day
+Late_Night,GTFS_Baseline,5.0,3089.4
+Late_Night,Robust_MILP,9.23,4275.7
+Early_AM,GTFS_Baseline,22.0,13593.4
+Early_AM,Robust_MILP,25.58,11853.1
+AM_Peak,GTFS_Baseline,36.0,22243.7
+AM_Peak,Robust_MILP,42.0,20198.4
+Midday,GTFS_Baseline,72.0,44487.4
+Midday,Robust_MILP,83.99,38921.2
+PM_Peak,GTFS_Baseline,36.0,22243.7
+PM_Peak,Robust_MILP,42.0,19599.8
+Evening,GTFS_Baseline,34.0,21007.9
+Evening,Robust_MILP,68.33,31662.9

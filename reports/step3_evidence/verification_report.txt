@@ -1,0 +1,20 @@
+STEP 3 VERIFICATION REPORT — PASSED: 17/17
+====================================================================
+[PASS] mass_conservation_24_to_48: max_err=9.095e-13
+[PASS] daily_summary_rows: rows=2072 (expected 2072)
+[PASS] all_1554_milps_optimal: n=1554, non_opt=0
+[PASS] zero_optimality_gap: max_gap=5.966e-16
+[PASS] carkm_budget_constraint: violations=0, max_ratio=0.998894
+[PASS] fleet_trains_ceiling: violations=0, max_trains=22.050/24.0
+[PASS] fleet_cars_ceiling: violations=0, max_cars=157.500/192.0
+[PASS] directional_balance_constraint: violations=0, max_imb=4.000
+[PASS] smooth_headway_step_constraint: violations=0, max_step=2
+[PASS] macro_period_consist_uniformity: violations=0
+[PASS] timetable_schema: cols=['date', 'scenario', 'direction', 'trip_id', 'num_cars', 'capacity', 'nominal_capacity', 'station_id', 'station_seq', 'arrival_min', 'departure_min']
+[PASS] timetable_no_nans: nans=0
+[PASS] timetable_coverage_518x4x2: dates=518, scens=4, dirs=2
+[PASS] exactly_25_stations_per_trip: unique_trips=457,442, min=25, max=25
+[PASS] monotonic_station_times: non_mono_seg=0, neg_dwell=0
+[PASS] no_boundary_train_bunching: min_actual_hw=7.50 min (req>=7.5), violations=0
+[PASS] four_300dpi_charts: figs=['fig1_peak_day_schedule_vs_demand.png', 'fig2_adaptive_wed_vs_fri_rain_holiday.png', 'fig3_pareto_epsilon_constraint.png', 'fig4_sensitivity_beta_and_periods.png']
+OVERALL RESULT: ALL CHECKS PASSED

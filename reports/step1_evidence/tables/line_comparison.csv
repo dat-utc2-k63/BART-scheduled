@@ -1,0 +1,6 @@
+line,heavy_rail_stations,directed_segments,exclusive_directed_segments,corridor_pkm_per_weekday,exclusive_pkm_per_weekday,mean_seg_riders_per_weekday,max_peak_hr_mean_load,p90_hourly_seg_load,strongest_tidal_pair,am_tidal_ratio,pm_tidal_ratio
+Yellow,26,51,17,2579709.0,749614.0,17463.0,4647.4,1848.0,EMBR<->WOAK,6.5,3.73
+Blue,18,34,6,2206635.0,177187.0,20213.0,4647.4,2138.0,EMBR<->WOAK,6.5,3.73
+Orange,21,40,2,1448088.0,11509.0,11476.0,3163.7,1157.0,12TH<->19TH,4.24,2.83
+Red,24,46,0,2093135.0,0.0,18233.0,4647.4,1837.0,EMBR<->WOAK,6.5,3.73
+Green,22,42,0,2437523.0,0.0,17457.0,4647.4,1851.0,EMBR<->WOAK,6.5,3.73

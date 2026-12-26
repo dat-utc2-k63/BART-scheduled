@@ -1,0 +1,767 @@
+{
+  "gtfs_stop_stats": {
+    "total_stops_txt_rows": 291,
+    "location_type_0_platforms": 109,
+    "location_type_1_parent_stations": 50,
+    "location_type_2_entrances": 132,
+    "rail_routes_count": 12,
+    "excluded_bus_bridge_routes": [
+      "BridgeA",
+      "BridgeB"
+    ],
+    "heavy_rail_station_count": 47,
+    "ebart_station_codes": [
+      "ANTC",
+      "PCTR"
+    ],
+    "oak_station_codes": [
+      "OAKL"
+    ]
+  },
+  "dataset_window": {
+    "start": "2023-01-01",
+    "end": "2026-11-30",
+    "include_provisional_2026_09_11": true,
+    "provisional_checks": {
+      "2026-09": {
+        "days_present": 31,
+        "expected_days": 30,
+        "day_coverage": 1.0333,
+        "avg_weekday_exits": 212644.5,
+        "settled_2026_avg_weekday_exits": 199736.8,
+        "rel_diff_vs_settled_2026": 0.0646,
+        "passed_quality_gate": true
+      },
+      "2026-10": {
+        "days_present": 31,
+        "expected_days": 31,
+        "day_coverage": 1.0,
+        "avg_weekday_exits": 224272.4,
+        "settled_2026_avg_weekday_exits": 199736.8,
+        "rel_diff_vs_settled_2026": 0.1228,
+        "passed_quality_gate": true
+      },
+      "2026-11": {
+        "days_present": 30,
+        "expected_days": 30,
+        "day_coverage": 1.0,
+        "avg_weekday_exits": 205876.4,
+        "settled_2026_avg_weekday_exits": 199736.8,
+        "rel_diff_vs_settled_2026": 0.0307,
+        "passed_quality_gate": true
+      }
+    },
+    "continuous_hours": 34320,
+    "zero_ridership_hours": 1409,
+    "zero_ridership_pct": 4.11,
+    "duplicate_od_keys_merged": 0,
+    "weather_missing_after_fill": 0
+  },
+  "pre_covid_2019_avg_weekday_exits": 409984.6,
+  "dataset_overview": [
+    {
+      "year": "2019",
+      "phase": "Pre-COVID",
+      "format": "annual_csv_gz_no_header",
+      "raw_rows": 10114285,
+      "zero_exit_rows": 0,
+      "self_trip_exits": 751091,
+      "total_exits": 118609605,
+      "days_covered": 365,
+      "avg_weekday_exits": 409985.0,
+      "pct_of_2019_weekday": 100.0
+    },
+    {
+      "year": "2020",
+      "phase": "COVID/Recovery (Excluded)",
+      "format": "annual_csv_gz_no_header",
+      "raw_rows": 5811863,
+      "zero_exit_rows": 0,
+      "self_trip_exits": 293346,
+      "total_exits": 31426279,
+      "days_covered": 362,
+      "avg_weekday_exits": 108188.0,
+      "pct_of_2019_weekday": 26.4
+    },
+    {
+      "year": "2021",
+      "phase": "COVID/Recovery (Excluded)",
+      "format": "annual_csv_gz_no_header",
+      "raw_rows": 6598064,
+      "zero_exit_rows": 0,
+      "self_trip_exits": 344760,
+      "total_exits": 24964402,
+      "days_covered": 365,
+      "avg_weekday_exits": 80399.0,
+      "pct_of_2019_weekday": 19.6
+    },
+    {
+      "year": "2022",
+      "phase": "COVID/Recovery (Excluded)",
+      "format": "annual_csv_gz_no_header",
+      "raw_rows": 8245370,
+      "zero_exit_rows": 0,
+      "self_trip_exits": 549755,
+      "total_exits": 41986747,
+      "days_covered": 365,
+      "avg_weekday_exits": 135433.0,
+      "pct_of_2019_weekday": 33.0
+    },
+    {
+      "year": "2023",
+      "phase": "Post-COVID (Train)",
+      "format": "annual_csv_gz_no_header",
+      "raw_rows": 8690367,
+      "zero_exit_rows": 0,
+      "self_trip_exits": 596971,
+      "total_exits": 49148692,
+      "days_covered": 365,
+      "avg_weekday_exits": 160865.0,
+      "pct_of_2019_weekday": 39.2
+    },
+    {
+      "year": "2024",
+      "phase": "Post-COVID (Train)",
+      "format": "annual_csv_gz_no_header",
+      "raw_rows": 8939603,
+      "zero_exit_rows": 0,
+      "self_trip_exits": 605855,
+      "total_exits": 51841276,
+      "days_covered": 366,
+      "avg_weekday_exits": 168532.0,
+      "pct_of_2019_weekday": 41.1
+    },
+    {
+      "year": "2025",
+      "phase": "Post-COVID (Val+Test)",
+      "format": "monthly_zip_header_bom",
+      "raw_rows": 9162678,
+      "zero_exit_rows": 2498,
+      "self_trip_exits": 577841,
+      "total_exits": 55520576,
+      "days_covered": 365,
+      "avg_weekday_exits": 179365.0,
+      "pct_of_2019_weekday": 43.7
+    },
+    {
+      "year": "2026",
+      "phase": "Post-COVID (Test, incl. Sep-Nov prov)",
+      "format": "monthly_zip_header_bom",
+      "raw_rows": 8776044,
+      "zero_exit_rows": 9917,
+      "self_trip_exits": 1535257,
+      "total_exits": 58623840,
+      "days_covered": 334,
+      "avg_weekday_exits": 205607.0,
+      "pct_of_2019_weekday": 50.1
+    }
+  ],
+  "line_comparison": [
+    {
+      "line": "Yellow",
+      "heavy_rail_stations": 26,
+      "directed_segments": 51,
+      "exclusive_directed_segments": 17,
+      "corridor_pkm_per_weekday": 2579709.0,
+      "exclusive_pkm_per_weekday": 749614.0,
+      "mean_seg_riders_per_weekday": 17463.0,
+      "max_peak_hr_mean_load": 4647.4,
+      "p90_hourly_seg_load": 1848.0,
+      "strongest_tidal_pair": "EMBR<->WOAK",
+      "am_tidal_ratio": 6.5,
+      "pm_tidal_ratio": 3.73
+    },
+    {
+      "line": "Blue",
+      "heavy_rail_stations": 18,
+      "directed_segments": 34,
+      "exclusive_directed_segments": 6,
+      "corridor_pkm_per_weekday": 2206635.0,
+      "exclusive_pkm_per_weekday": 177187.0,
+      "mean_seg_riders_per_weekday": 20213.0,
+      "max_peak_hr_mean_load": 4647.4,
+      "p90_hourly_seg_load": 2138.0,
+      "strongest_tidal_pair": "EMBR<->WOAK",
+      "am_tidal_ratio": 6.5,
+      "pm_tidal_ratio": 3.73
+    },
+    {
+      "line": "Orange",
+      "heavy_rail_stations": 21,
+      "directed_segments": 40,
+      "exclusive_directed_segments": 2,
+      "corridor_pkm_per_weekday": 1448088.0,
+      "exclusive_pkm_per_weekday": 11509.0,
+      "mean_seg_riders_per_weekday": 11476.0,
+      "max_peak_hr_mean_load": 3163.7,
+      "p90_hourly_seg_load": 1157.0,
+      "strongest_tidal_pair": "12TH<->19TH",
+      "am_tidal_ratio": 4.24,
+      "pm_tidal_ratio": 2.83
+    },
+    {
+      "line": "Red",
+      "heavy_rail_stations": 24,
+      "directed_segments": 46,
+      "exclusive_directed_segments": 0,
+      "corridor_pkm_per_weekday": 2093135.0,
+      "exclusive_pkm_per_weekday": 0.0,
+      "mean_seg_riders_per_weekday": 18233.0,
+      "max_peak_hr_mean_load": 4647.4,
+      "p90_hourly_seg_load": 1837.0,
+      "strongest_tidal_pair": "EMBR<->WOAK",
+      "am_tidal_ratio": 6.5,
+      "pm_tidal_ratio": 3.73
+    },
+    {
+      "line": "Green",
+      "heavy_rail_stations": 22,
+      "directed_segments": 42,
+      "exclusive_directed_segments": 0,
+      "corridor_pkm_per_weekday": 2437523.0,
+      "exclusive_pkm_per_weekday": 0.0,
+      "mean_seg_riders_per_weekday": 17457.0,
+      "max_peak_hr_mean_load": 4647.4,
+      "p90_hourly_seg_load": 1851.0,
+      "strongest_tidal_pair": "EMBR<->WOAK",
+      "am_tidal_ratio": 6.5,
+      "pm_tidal_ratio": 3.73
+    }
+  ],
+  "assignment_summary": {
+    "sp_p300": {
+      "method": "SP_P300s",
+      "transfer_penalty_sec": 300.0,
+      "use_mnl": false,
+      "k_shortest": 1,
+      "theta_per_sec": null,
+      "od_pairs": 2450,
+      "multi_path_od_pairs": 0,
+      "multi_path_pct": 0.0,
+      "max_alternatives": 1,
+      "mean_expected_hops": 10.62,
+      "runtime_sec": 0.29
+    },
+    "mnl_p300": {
+      "method": "MNL_K3_P300s",
+      "transfer_penalty_sec": 300.0,
+      "use_mnl": true,
+      "k_shortest": 3,
+      "theta_per_sec": 0.005,
+      "od_pairs": 2450,
+      "multi_path_od_pairs": 334,
+      "multi_path_pct": 13.63,
+      "max_alternatives": 3,
+      "mean_expected_hops": 10.653,
+      "runtime_sec": 105.89
+    },
+    "sensitivities": {
+      "mnl_p180": {
+        "method": "MNL_K3_P180s",
+        "transfer_penalty_sec": 180.0,
+        "use_mnl": true,
+        "k_shortest": 3,
+        "theta_per_sec": 0.005,
+        "od_pairs": 2450,
+        "multi_path_od_pairs": 145,
+        "multi_path_pct": 5.92,
+        "max_alternatives": 2,
+        "mean_expected_hops": 10.637,
+        "runtime_sec": 107.97
+      },
+      "mnl_p480": {
+        "method": "MNL_K3_P480s",
+        "transfer_penalty_sec": 480.0,
+        "use_mnl": true,
+        "k_shortest": 3,
+        "theta_per_sec": 0.005,
+        "od_pairs": 2450,
+        "multi_path_od_pairs": 705,
+        "multi_path_pct": 28.78,
+        "max_alternatives": 3,
+        "mean_expected_hops": 10.67,
+        "runtime_sec": 100.76
+      }
+    },
+    "od_pairs_with_different_weights": 334,
+    "od_pairs_different_pct": 13.63,
+    "total_interstation_riders": 211817153.0,
+    "riders_on_competing_path_ods": 27728207.0,
+    "riders_affected_pct": 13.09,
+    "global_corr_sp_vs_mnl": 0.999922,
+    "global_mae_sp_vs_mnl": 1.9387,
+    "corridor_comparison_2024_weekday": [
+      {
+        "edge_id": "WOAK->EMBR",
+        "sp_p300_wkday_mean_hr": 1827.52,
+        "mnl_p300_wkday_mean_hr": 1827.52,
+        "mnl_p180_wkday_mean_hr": 1827.52,
+        "mnl_p480_wkday_mean_hr": 1827.52,
+        "mnl_vs_sp_pct": 0.0
+      },
+      {
+        "edge_id": "EMBR->WOAK",
+        "sp_p300_wkday_mean_hr": 1789.32,
+        "mnl_p300_wkday_mean_hr": 1789.32,
+        "mnl_p180_wkday_mean_hr": 1789.32,
+        "mnl_p480_wkday_mean_hr": 1789.32,
+        "mnl_vs_sp_pct": 0.0
+      },
+      {
+        "edge_id": "MCAR->19TH",
+        "sp_p300_wkday_mean_hr": 1188.59,
+        "mnl_p300_wkday_mean_hr": 1188.59,
+        "mnl_p180_wkday_mean_hr": 1188.59,
+        "mnl_p480_wkday_mean_hr": 1188.59,
+        "mnl_vs_sp_pct": 0.0
+      },
+      {
+        "edge_id": "19TH->MCAR",
+        "sp_p300_wkday_mean_hr": 1180.52,
+        "mnl_p300_wkday_mean_hr": 1180.52,
+        "mnl_p180_wkday_mean_hr": 1180.52,
+        "mnl_p480_wkday_mean_hr": 1180.52,
+        "mnl_vs_sp_pct": 0.0
+      },
+      {
+        "edge_id": "12TH->LAKE",
+        "sp_p300_wkday_mean_hr": 233.9,
+        "mnl_p300_wkday_mean_hr": 254.73,
+        "mnl_p180_wkday_mean_hr": 232.79,
+        "mnl_p480_wkday_mean_hr": 232.45,
+        "mnl_vs_sp_pct": 8.91
+      },
+      {
+        "edge_id": "LAKE->12TH",
+        "sp_p300_wkday_mean_hr": 230.17,
+        "mnl_p300_wkday_mean_hr": 266.94,
+        "mnl_p180_wkday_mean_hr": 292.56,
+        "mnl_p480_wkday_mean_hr": 242.56,
+        "mnl_vs_sp_pct": 15.97
+      },
+      {
+        "edge_id": "LAKE->FTVL",
+        "sp_p300_wkday_mean_hr": 810.85,
+        "mnl_p300_wkday_mean_hr": 810.85,
+        "mnl_p180_wkday_mean_hr": 810.85,
+        "mnl_p480_wkday_mean_hr": 810.85,
+        "mnl_vs_sp_pct": 0.0
+      },
+      {
+        "edge_id": "FTVL->LAKE",
+        "sp_p300_wkday_mean_hr": 818.02,
+        "mnl_p300_wkday_mean_hr": 818.02,
+        "mnl_p180_wkday_mean_hr": 818.02,
+        "mnl_p480_wkday_mean_hr": 818.02,
+        "mnl_vs_sp_pct": 0.0
+      },
+      {
+        "edge_id": "BAYF->SANL",
+        "sp_p300_wkday_mean_hr": 599.88,
+        "mnl_p300_wkday_mean_hr": 599.88,
+        "mnl_p180_wkday_mean_hr": 599.88,
+        "mnl_p480_wkday_mean_hr": 599.88,
+        "mnl_vs_sp_pct": 0.0
+      },
+      {
+        "edge_id": "SANL->BAYF",
+        "sp_p300_wkday_mean_hr": 592.92,
+        "mnl_p300_wkday_mean_hr": 592.92,
+        "mnl_p180_wkday_mean_hr": 592.92,
+        "mnl_p480_wkday_mean_hr": 592.92,
+        "mnl_vs_sp_pct": 0.0
+      }
+    ],
+    "kirchhoff_mnl": {
+      "max_abs_err": 7.275957614183426e-12,
+      "mean_abs_err": 2.644450828834095e-14
+    },
+    "kirchhoff_sp": {
+      "max_abs_err": 0.0,
+      "mean_abs_err": 0.0
+    },
+    "expected_edge_rider_sum_mnl": 1555891483.9568436,
+    "actual_edge_rider_sum_mnl": 1555891483.9568439,
+    "path_length_rel_err_mnl": 1.5323599464355422e-16,
+    "shuttle_decomposition": {
+      "ebart_internal_exits": 57700,
+      "ebart_crossing_heavy_rail_exits": 5274961,
+      "oak_crossing_heavy_rail_exits": 1546833,
+      "ebart_internal_pct": 0.0272,
+      "ebart_crossing_pct": 2.4903,
+      "oak_crossing_pct": 0.7303
+    }
+  },
+  "weekday_and_exogenous": {
+    "tue_thu_mean": 190591.6,
+    "mon_mean": 160624.9,
+    "fri_mean": 155881.7,
+    "mon_vs_tue_thu_pct": -15.72,
+    "fri_vs_tue_thu_pct": -18.21,
+    "dry_weekday_mean": 180822.0,
+    "dry_weekday_n": 770,
+    "rainy_weekday_mean": 167325.3,
+    "rainy_weekday_n": 202,
+    "rainy_vs_dry_pct": -7.46,
+    "rainy_welch_t": -5.347,
+    "rainy_welch_p": 1.8861302353232635e-07,
+    "rainy_mwu_p": 4.547161595514543e-07,
+    "heavy_rain_mean": 158301.4,
+    "heavy_rain_n": 109,
+    "heavy_rain_vs_dry_pct": -12.45,
+    "heavy_rain_welch_p": 3.2405775033759585e-10,
+    "holiday_weekday_mean": 92215.9,
+    "holiday_weekday_n": 49,
+    "normal_weekday_mean": 178017.1,
+    "holiday_vs_normal_pct": -48.2,
+    "holiday_welch_t": -14.504,
+    "holiday_welch_p": 1.2594622493760248e-19,
+    "holiday_mwu_p": 2.3956832150407086e-25,
+    "gtfs_yellow_daily_trains": {
+      "weekday": 206,
+      "saturday": 114,
+      "sunday": 102
+    }
+  },
+  "weekday_table": [
+    {
+      "dow": 0,
+      "day_vi": "Th\u1ee9 2",
+      "day_en": "Mon",
+      "n_days": 182,
+      "mean_exits": 160624.9,
+      "median_exits": 158730.5,
+      "std_exits": 19613.7,
+      "q25_exits": 146524.0,
+      "q75_exits": 173973.0,
+      "gtfs_yellow_daily_trains": 206,
+      "riders_per_gtfs_yellow_train_proxy": 779.7
+    },
+    {
+      "dow": 1,
+      "day_vi": "Th\u1ee9 3",
+      "day_en": "Tue",
+      "n_days": 201,
+      "mean_exits": 190367.8,
+      "median_exits": 190240.0,
+      "std_exits": 26516.4,
+      "q25_exits": 178270.0,
+      "q75_exits": 207144.0,
+      "gtfs_yellow_daily_trains": 206,
+      "riders_per_gtfs_yellow_train_proxy": 924.1
+    },
+    {
+      "dow": 2,
+      "day_vi": "Th\u1ee9 4",
+      "day_en": "Wed",
+      "n_days": 199,
+      "mean_exits": 190891.2,
+      "median_exits": 190422.0,
+      "std_exits": 26588.3,
+      "q25_exits": 178966.5,
+      "q75_exits": 207265.0,
+      "gtfs_yellow_daily_trains": 206,
+      "riders_per_gtfs_yellow_train_proxy": 926.7
+    },
+    {
+      "dow": 3,
+      "day_vi": "Th\u1ee9 5",
+      "day_en": "Thu",
+      "n_days": 195,
+      "mean_exits": 190516.6,
+      "median_exits": 186682.0,
+      "std_exits": 24419.0,
+      "q25_exits": 175914.0,
+      "q75_exits": 208289.5,
+      "gtfs_yellow_daily_trains": 206,
+      "riders_per_gtfs_yellow_train_proxy": 924.8
+    },
+    {
+      "dow": 4,
+      "day_vi": "Th\u1ee9 6",
+      "day_en": "Fri",
+      "n_days": 195,
+      "mean_exits": 155881.7,
+      "median_exits": 153368.0,
+      "std_exits": 22136.4,
+      "q25_exits": 144036.5,
+      "q75_exits": 170150.5,
+      "gtfs_yellow_daily_trains": 206,
+      "riders_per_gtfs_yellow_train_proxy": 756.7
+    },
+    {
+      "dow": 5,
+      "day_vi": "Th\u1ee9 7",
+      "day_en": "Sat",
+      "n_days": 201,
+      "mean_exits": 105011.2,
+      "median_exits": 101490.0,
+      "std_exits": 20595.8,
+      "q25_exits": 90185.0,
+      "q75_exits": 119332.0,
+      "gtfs_yellow_daily_trains": 114,
+      "riders_per_gtfs_yellow_train_proxy": 921.2
+    },
+    {
+      "dow": 6,
+      "day_vi": "CN",
+      "day_en": "Sun",
+      "n_days": 201,
+      "mean_exits": 78696.9,
+      "median_exits": 75396.0,
+      "std_exits": 17768.2,
+      "q25_exits": 67918.0,
+      "q75_exits": 86522.0,
+      "gtfs_yellow_daily_trains": 102,
+      "riders_per_gtfs_yellow_train_proxy": 771.5
+    }
+  ],
+  "rain_bins": [
+    {
+      "category": "Dry (<0.5mm)",
+      "n_days": 774,
+      "mean_exits": 180827.4,
+      "median_exits": 181147.0,
+      "std_exits": 26859.2
+    },
+    {
+      "category": "Light (0.5-5mm)",
+      "n_days": 89,
+      "mean_exits": 177723.5,
+      "median_exits": 180465.0,
+      "std_exits": 30532.0
+    },
+    {
+      "category": "Mod/Heavy (>5mm)",
+      "n_days": 109,
+      "mean_exits": 158301.4,
+      "median_exits": 161206.0,
+      "std_exits": 32984.3
+    }
+  ],
+  "yellow_baseline_meta": {
+    "corridor_name": "Yellow Line Heavy-Rail Core (PITT <-> SFIA)",
+    "canonical_stations_southbound": [
+      "PITT",
+      "NCON",
+      "CONC",
+      "PHIL",
+      "WCRK",
+      "LAFY",
+      "ORIN",
+      "ROCK",
+      "MCAR",
+      "19TH",
+      "12TH",
+      "WOAK",
+      "EMBR",
+      "MONT",
+      "POWL",
+      "CIVC",
+      "16TH",
+      "24TH",
+      "GLEN",
+      "BALB",
+      "DALY",
+      "COLM",
+      "SSAN",
+      "SBRN",
+      "SFIA"
+    ],
+    "mlbr_extension_note": [
+      "SFIA",
+      "MLBR"
+    ],
+    "ebart_extension_excluded_from_heavy_rail": [
+      "ANTC",
+      "PCTR",
+      "PITT"
+    ],
+    "num_stations": 25,
+    "num_segments_per_dir": 24,
+    "one_way_run_time_min": 81.0,
+    "one_way_dwell_time_min": 5.5,
+    "one_way_total_time_min": 86.5,
+    "round_trip_min_excl_turnaround": 173.0,
+    "recommended_turnaround_min_per_terminal": 8.0,
+    "round_trip_cycle_min_est": 189.0,
+    "daily_departures_transbay_core": {
+      "Saturday": {
+        "Yellow-N": 57,
+        "Yellow-S": 57
+      },
+      "Sunday": {
+        "Yellow-N": 51,
+        "Yellow-S": 51
+      },
+      "Weekday": {
+        "Yellow-N": 103,
+        "Yellow-S": 103
+      }
+    },
+    "ebart_antc_trips_by_service": {
+      "Weekday": 117,
+      "Saturday": 111,
+      "Sunday": 99
+    },
+    "mlbr_yellow_trips_by_service": {
+      "Weekday": 35,
+      "Saturday": 33,
+      "Sunday": 33
+    },
+    "rolling_stock_reference": {
+      "car_seats": 54,
+      "car_crush_capacity": 190,
+      "consist_options_cars": [
+        6,
+        8,
+        10
+      ],
+      "default_cars": 8,
+      "default_seated_capacity": 432,
+      "default_crush_capacity": 1520
+    },
+    "station_median_dwell_sec_weekday": {
+      "12TH": 30.0,
+      "16TH": 0.0,
+      "19TH": 60.0,
+      "24TH": 0.0,
+      "BALB": 0.0,
+      "CIVC": 0.0,
+      "COLM": 0.0,
+      "CONC": 0.0,
+      "DALY": 60.0,
+      "EMBR": 0.0,
+      "GLEN": 0.0,
+      "LAFY": 60.0,
+      "MCAR": 60.0,
+      "MONT": 60.0,
+      "NCON": 0.0,
+      "ORIN": 0.0,
+      "PHIL": 0.0,
+      "PITT": 60.0,
+      "POWL": 0.0,
+      "ROCK": 0.0,
+      "SBRN": 0.0,
+      "SFIA": 0.0,
+      "SSAN": 0.0,
+      "WCRK": 0.0,
+      "WOAK": 0.0
+    }
+  },
+  "yellow_transbay_am_peak": [
+    {
+      "corridor": "Transbay Tube (Trunk)",
+      "pair": "WOAK<->EMBR",
+      "period": "AM_Peak_07_09",
+      "yellow_s_mean": 7320.8,
+      "yellow_s_p90": 10746.5,
+      "yellow_n_mean": 1125.6,
+      "yellow_n_p90": 1621.0,
+      "ratio_S_to_N": 6.5
+    },
+    {
+      "corridor": "Transbay Tube (Trunk)",
+      "pair": "WOAK<->EMBR",
+      "period": "Midday_10_14",
+      "yellow_s_mean": 1990.6,
+      "yellow_s_p90": 3243.2,
+      "yellow_n_mean": 1247.4,
+      "yellow_n_p90": 2072.0,
+      "ratio_S_to_N": 1.6
+    },
+    {
+      "corridor": "Transbay Tube (Trunk)",
+      "pair": "WOAK<->EMBR",
+      "period": "PM_Peak_16_18",
+      "yellow_s_mean": 1974.1,
+      "yellow_s_p90": 2711.0,
+      "yellow_n_mean": 7363.6,
+      "yellow_n_p90": 10214.5,
+      "ratio_S_to_N": 0.27
+    }
+  ],
+  "yellow_caldecott_am_peak": [
+    {
+      "corridor": "Caldecott Tunnel (Yellow-only)",
+      "pair": "ORIN<->ROCK",
+      "period": "AM_Peak_07_09",
+      "yellow_s_mean": 2298.9,
+      "yellow_s_p90": 3408.5,
+      "yellow_n_mean": 267.4,
+      "yellow_n_p90": 364.0,
+      "ratio_S_to_N": 8.6
+    },
+    {
+      "corridor": "Caldecott Tunnel (Yellow-only)",
+      "pair": "ORIN<->ROCK",
+      "period": "Midday_10_14",
+      "yellow_s_mean": 502.4,
+      "yellow_s_p90": 840.0,
+      "yellow_n_mean": 342.3,
+      "yellow_n_p90": 620.0,
+      "ratio_S_to_N": 1.47
+    },
+    {
+      "corridor": "Caldecott Tunnel (Yellow-only)",
+      "pair": "ORIN<->ROCK",
+      "period": "PM_Peak_16_18",
+      "yellow_s_mean": 450.7,
+      "yellow_s_p90": 608.5,
+      "yellow_n_mean": 2328.0,
+      "yellow_n_p90": 3252.0,
+      "ratio_S_to_N": 0.19
+    }
+  ],
+  "gwn_shapes": {
+    "Y": [
+      34320,
+      95
+    ],
+    "X_dynamic": [
+      34320,
+      13
+    ],
+    "X_edge_static": [
+      95,
+      5
+    ],
+    "adj_line_graph": [
+      95,
+      95
+    ],
+    "P_fwd": [
+      95,
+      95
+    ],
+    "P_bwd": [
+      95,
+      95
+    ],
+    "train_len": 17544,
+    "val_len": 4344,
+    "test_len": 12432,
+    "dynamic_feature_names": [
+      "hour_sin",
+      "hour_cos",
+      "dow_sin",
+      "dow_cos",
+      "month_sin",
+      "month_cos",
+      "is_weekend",
+      "is_holiday",
+      "is_operating_hour",
+      "temp_c",
+      "precip_mm_mean",
+      "wind_kmh_mean",
+      "is_rainy"
+    ],
+    "static_feature_names": [
+      "travel_time_sec",
+      "distance_km",
+      "num_lines",
+      "is_transbay",
+      "is_yellow"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+STEP 4 VERIFICATION REPORT — PASSED: 10/10
+====================================================================
+[PASS] simpy_runs_count: base_runs=10360, stress_cons_err=0
+[PASS] daily_metrics_rows: rows=2072 (expected 2072)
+[PASS] daily_metrics_no_nans: nans=0
+[PASS] passenger_conservation_all_runs: base_err=0, stress_err=0
+[PASS] capacity_never_exceeded: base_viol=0, stress_viol=0
+[PASS] no_negative_wait_times: min_wait=0.000000, min_avg_wait=4.1957
+[PASS] crn_bit_exact_reproducibility: same_seed_identical=True, diff_seed_distinct=True
+[PASS] evidence_tables_complete: missing=[]
+[PASS] four_300dpi_charts: figs=['fig1_simpy_4scenarios_kpis.png', 'fig2_queue_and_load_heatmap_peak_day.png', 'fig3_stress_test_surge_curves.png', 'fig4_gap_to_oracle_waterfall.png']
+[PASS] final_thesis_summary_exists: size=6051 bytes
+OVERALL RESULT: ALL CHECKS PASSED

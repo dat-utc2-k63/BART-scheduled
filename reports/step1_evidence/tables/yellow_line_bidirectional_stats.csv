@@ -1,0 +1,31 @@
+corridor,pair,period,yellow_s_mean,yellow_s_p90,yellow_n_mean,yellow_n_p90,ratio_S_to_N
+Transbay Tube (Trunk),WOAK<->EMBR,AM_Peak_07_09,7320.8,10746.5,1125.6,1621.0,6.5
+Transbay Tube (Trunk),WOAK<->EMBR,Midday_10_14,1990.6,3243.2,1247.4,2072.0,1.6
+Transbay Tube (Trunk),WOAK<->EMBR,PM_Peak_16_18,1974.1,2711.0,7363.6,10214.5,0.27
+Transbay Tube (Trunk),WOAK<->EMBR,Evening_19_23,625.3,1072.0,1970.3,3760.1,0.32
+Transbay Tube (Trunk),WOAK<->EMBR,Early_05_06,2275.0,3878.7,205.9,358.0,11.05
+Caldecott Tunnel (Yellow-only),ORIN<->ROCK,AM_Peak_07_09,2298.9,3408.5,267.4,364.0,8.6
+Caldecott Tunnel (Yellow-only),ORIN<->ROCK,Midday_10_14,502.4,840.0,342.3,620.0,1.47
+Caldecott Tunnel (Yellow-only),ORIN<->ROCK,PM_Peak_16_18,450.7,608.5,2328.0,3252.0,0.19
+Caldecott Tunnel (Yellow-only),ORIN<->ROCK,Evening_19_23,145.9,244.1,527.5,1096.0,0.28
+Caldecott Tunnel (Yellow-only),ORIN<->ROCK,Early_05_06,917.5,1655.0,57.8,113.0,15.88
+Rockridge-MacArthur (Yellow-only),ROCK<->MCAR,AM_Peak_07_09,2605.3,3917.5,306.2,414.5,8.51
+Rockridge-MacArthur (Yellow-only),ROCK<->MCAR,Midday_10_14,583.8,978.1,404.8,717.1,1.44
+Rockridge-MacArthur (Yellow-only),ROCK<->MCAR,PM_Peak_16_18,541.7,742.0,2634.8,3701.5,0.21
+Rockridge-MacArthur (Yellow-only),ROCK<->MCAR,Evening_19_23,176.4,298.0,607.3,1246.2,0.29
+Rockridge-MacArthur (Yellow-only),ROCK<->MCAR,Early_05_06,952.8,1727.0,62.2,119.0,15.31
+Walnut Creek-Lafayette (Yellow-only),WCRK<->LAFY,AM_Peak_07_09,1864.2,2678.5,232.4,321.0,8.02
+Walnut Creek-Lafayette (Yellow-only),WCRK<->LAFY,Midday_10_14,410.6,664.1,278.4,495.0,1.47
+Walnut Creek-Lafayette (Yellow-only),WCRK<->LAFY,PM_Peak_16_18,352.8,461.0,1916.5,2649.5,0.18
+Walnut Creek-Lafayette (Yellow-only),WCRK<->LAFY,Evening_19_23,121.9,199.0,443.3,921.0,0.28
+Walnut Creek-Lafayette (Yellow-only),WCRK<->LAFY,Early_05_06,825.0,1471.0,51.4,102.0,16.06
+SF Trunk (Glen Park-Balboa),GLEN<->BALB,AM_Peak_07_09,883.0,1234.5,1907.6,2775.5,0.46
+SF Trunk (Glen Park-Balboa),GLEN<->BALB,Midday_10_14,661.1,842.1,792.0,959.0,0.83
+SF Trunk (Glen Park-Balboa),GLEN<->BALB,PM_Peak_16_18,1985.1,2845.0,1153.4,1429.5,1.72
+SF Trunk (Glen Park-Balboa),GLEN<->BALB,Evening_19_23,496.2,841.1,382.1,684.1,1.3
+SF Trunk (Glen Park-Balboa),GLEN<->BALB,Early_05_06,264.1,538.7,456.1,762.0,0.58
+SFO Airport Branch,SBRN<->SFIA,AM_Peak_07_09,244.3,318.1,270.6,393.5,0.9
+SFO Airport Branch,SBRN<->SFIA,Midday_10_14,202.0,264.1,336.2,432.0,0.6
+SFO Airport Branch,SBRN<->SFIA,PM_Peak_16_18,185.9,247.6,539.3,687.6,0.34
+SFO Airport Branch,SBRN<->SFIA,Evening_19_23,92.5,170.3,246.5,377.4,0.38
+SFO Airport Branch,SBRN<->SFIA,Early_05_06,99.1,233.3,40.6,77.8,2.44

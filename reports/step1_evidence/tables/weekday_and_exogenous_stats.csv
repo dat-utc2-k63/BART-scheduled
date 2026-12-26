@@ -1,0 +1,12 @@
+group,label,n_days,mean_exits,std_exits,gtfs_yellow_trains
+day_of_week,Mon,182,160624.9,19613.7,206.0
+day_of_week,Tue,201,190367.8,26516.4,206.0
+day_of_week,Wed,199,190891.2,26588.3,206.0
+day_of_week,Thu,195,190516.6,24419.0,206.0
+day_of_week,Fri,195,155881.7,22136.4,206.0
+day_of_week,Sat,201,105011.2,20595.8,114.0
+day_of_week,Sun,201,78696.9,17768.2,102.0
+rain_weekday,Dry (<0.5mm),774,180827.4,26859.2,206.0
+rain_weekday,Light (0.5-5mm),89,177723.5,30532.0,206.0
+rain_weekday,Mod/Heavy (>5mm),109,158301.4,32984.3,206.0
+holiday,CA Holiday (Weekday),49,92215.9,40902.9,

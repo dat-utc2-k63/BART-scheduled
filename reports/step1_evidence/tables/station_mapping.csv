@@ -1,0 +1,51 @@
+station_code,station_name,lat,lon,platform_count,platform_ids,lines_served,num_lines,is_ebart,is_oak_apm,subsystem,is_yellow,station_idx
+12TH,12th Street / Oakland City Center,37.803482,-122.27163,3,K10-1|K10-2|K10-3,Orange|Red|Yellow,3,False,False,heavy_rail,True,0
+16TH,16th Street / Mission,37.765173,-122.419704,2,M50-1|M50-2,Blue|Green|Red|Yellow,4,False,False,heavy_rail,True,1
+19TH,19th Street Oakland,37.808078,-122.268758,3,K20-1|K20-2|K20-3,Orange|Red|Yellow,3,False,False,heavy_rail,True,2
+24TH,24th Street / Mission,37.752419,-122.418468,3,M60-1|M60-2|M60-B,Blue|Green|Red|Yellow,4,False,False,heavy_rail,True,3
+ANTC,Antioch,37.995373,-121.780346,2,E30-1|E30-2,Yellow,1,True,False,ebart,False,4
+ASHB,Ashby,37.853072,-122.269771,2,R10-1|R10-2,Orange|Red,2,False,False,heavy_rail,False,5
+BALB,Balboa Park,37.721747,-122.447457,3,M80-1|M80-2|M80-B,Blue|Green|Red|Yellow,4,False,False,heavy_rail,True,6
+BAYF,Bay Fair,37.696908,-122.126446,2,A50-1|A50-2,Blue|Green|Orange,3,False,False,heavy_rail,False,7
+BERY,Berryessa / North San Jose,37.368473,-121.874681,2,S50-1|S50-2,Green|Orange,2,False,False,heavy_rail,False,8
+CAST,Castro Valley,37.690737,-122.075601,2,L10-1|L10-2,Blue,1,False,False,heavy_rail,False,9
+CIVC,Civic Center / UN Plaza,37.779408,-122.413826,2,M40-1|M40-2,Blue|Green|Red|Yellow,4,False,False,heavy_rail,True,10
+COLM,Colma,37.684635,-122.466157,2,W10-1|W10-2,Red|Yellow,2,False,False,heavy_rail,True,11
+COLS,Coliseum,37.753576,-122.196716,3,A30-1|A30-2|H10,Blue|Green|Grey|Orange,4,False,False,heavy_rail,False,12
+CONC,Concord,37.973757,-122.029072,2,C60-1|C60-2,Yellow,1,False,False,heavy_rail,True,13
+DALY,Daly City,37.706259,-122.468908,4,M90-1|M90-2|M90-3|M90-B,Blue|Green|Red|Yellow,4,False,False,heavy_rail,True,14
+DBRK,Downtown Berkeley,37.87011,-122.268109,2,R20-1|R20-2,Orange|Red,2,False,False,heavy_rail,False,15
+DELN,El Cerrito Del Norte,37.925184,-122.316892,2,R50-1|R50-2,Orange|Red,2,False,False,heavy_rail,False,16
+DUBL,Dublin / Pleasanton,37.701646,-121.899229,2,L30-1|L30-2,Blue,1,False,False,heavy_rail,False,17
+EMBR,Embarcadero,37.792762,-122.397037,2,M16-1|M16-2,Blue|Green|Red|Yellow,4,False,False,heavy_rail,True,18
+FRMT,Fremont,37.55748,-121.976619,2,A90-1|A90-2,Green|Orange,2,False,False,heavy_rail,False,19
+FTVL,Fruitvale,37.774841,-122.224081,2,A20-1|A20-2,Blue|Green|Orange,3,False,False,heavy_rail,False,20
+GLEN,Glen Park,37.733235,-122.433515,3,M70-1|M70-2|M70-B,Blue|Green|Red|Yellow,4,False,False,heavy_rail,True,21
+HAYW,Hayward,37.669699,-122.086958,2,A60-1|A60-2,Green|Orange,2,False,False,heavy_rail,False,22
+LAFY,Lafayette,37.893183,-122.12462,2,C30-1|C30-2,Yellow,1,False,False,heavy_rail,True,23
+LAKE,Lake Merritt,37.797322,-122.265247,2,A10-1|A10-2,Blue|Green|Orange,3,False,False,heavy_rail,False,24
+MCAR,MacArthur,37.828803,-122.267105,4,K30-1|K30-2|K30-3|K30-4,Orange|Red|Yellow,3,False,False,heavy_rail,True,25
+MLBR,Millbrae,37.600237,-122.386757,1,W40-3,Red|Yellow,2,False,False,heavy_rail,True,26
+MLPT,Milpitas,37.410277,-121.891081,2,S40-1|S40-2,Green|Orange,2,False,False,heavy_rail,False,27
+MONT,Montgomery Street,37.789173,-122.401587,2,M20-1|M20-2,Blue|Green|Red|Yellow,4,False,False,heavy_rail,True,28
+NBRK,North Berkeley,37.874005,-122.283523,2,R30-1|R30-2,Orange|Red,2,False,False,heavy_rail,False,29
+NCON,North Concord / Martinez,38.003383,-122.024512,2,C70-1|C70-2,Yellow,1,False,False,heavy_rail,True,30
+OAKL,Oakland International Airport,37.713256,-122.212237,1,H40,Grey,1,False,True,oak_apm,False,31
+ORIN,Orinda,37.878481,-122.183667,2,C20-1|C20-2,Yellow,1,False,False,heavy_rail,True,32
+PCTR,Pittsburg Center,38.016847,-121.889062,2,E20-1|E20-2,Yellow,1,True,False,ebart,False,33
+PHIL,Pleasant Hill / Contra Costa Centre,37.928434,-122.055971,2,C50-1|C50-2,Yellow,1,False,False,heavy_rail,True,34
+PITT,Pittsburg / Bay Point,38.01891,-121.944236,2,C80-1|C80-2,Yellow,1,False,False,heavy_rail,True,35
+PLZA,El Cerrito Plaza,37.90261,-122.29892,2,R40-1|R40-2,Orange|Red,2,False,False,heavy_rail,False,36
+POWL,Powell Street,37.784606,-122.407331,2,M30-1|M30-2,Blue|Green|Red|Yellow,4,False,False,heavy_rail,True,37
+RICH,Richmond,37.936758,-122.353047,2,R60-1|R60-2,Orange|Red,2,False,False,heavy_rail,False,38
+ROCK,Rockridge,37.844755,-122.251235,2,C10-1|C10-2,Yellow,1,False,False,heavy_rail,True,39
+SANL,San Leandro,37.721784,-122.16074,2,A40-1|A40-2,Blue|Green|Orange,3,False,False,heavy_rail,False,40
+SBRN,San Bruno,37.63773,-122.416326,2,W30-1|W30-2,Red|Yellow,2,False,False,heavy_rail,True,41
+SFIA,San Francisco International Airport,37.616091,-122.391954,3,Y10-1|Y10-2|Y10-3,Red|Yellow,2,False,False,heavy_rail,True,42
+SHAY,South Hayward,37.63434,-122.057182,2,A70-1|A70-2,Green|Orange,2,False,False,heavy_rail,False,43
+SSAN,South San Francisco,37.664462,-122.444211,2,W20-1|W20-2,Red|Yellow,2,False,False,heavy_rail,True,44
+UCTY,Union City,37.590735,-122.017248,2,A80-1|A80-2,Green|Orange,2,False,False,heavy_rail,False,45
+WARM,Warm Springs / South Fremont,37.502285,-121.939395,2,S20-1|S20-2,Green|Orange,2,False,False,heavy_rail,False,46
+WCRK,Walnut Creek,37.905791,-122.067327,2,C40-1|C40-2,Yellow,1,False,False,heavy_rail,True,47
+WDUB,West Dublin / Pleasanton,37.699721,-121.928277,2,L20-1|L20-2,Blue,1,False,False,heavy_rail,False,48
+WOAK,West Oakland,37.804888,-122.295151,2,M10-1|M10-2,Blue|Green|Red|Yellow,4,False,False,heavy_rail,True,49
